@@ -13,12 +13,15 @@
 
 # Hi, I'm Abdallah. 👋
 
-### Junior Cloud Engineer | Former Aeronautical Engineer (7 Years)
+### Cloud Engineer @ Schwarz Digits · Former Aerospace Engineer
 
-I am an engineer transitioning from high-precision aerospace systems to **Cloud Infrastructure**. 
-My background in **Finite Element Analysis** (Safran/Nenuphar) taught me that system failure is not an option, it's a design constraint. I am now applying that same rigor to building reliable, scalable cloud solutions.
+I build backend services, cloud infrastructure and automation tools.
 
-I am not just looking to write code; I am looking to build and maintain the infrastructure that code runs on.
+Before moving into software, I spent seven years in aerospace and mechanical engineering, working on structural analysis, numerical simulations and engineering automation.
+
+Today, I work primarily with Go, Python and Kubernetes. I'm particularly interested in distributed systems, infrastructure reliability and developer tooling.
+
+📍 Germany · 🇫🇷 French · 🇬🇧 English · 🇩🇿 Arabic
 
 ---
 
